@@ -28,7 +28,7 @@ def display_weather(data, city):
 
 def main():
     while True:
-        city = input("Enter a city (or 'quit' to exit): ").lower()
+        city = input("Enter a city (or 'quit' to exit): ")
         if city == 'quit':
             print("Goodbye")
             break
